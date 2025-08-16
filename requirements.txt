@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+yfinance
+plotly
+flask
+flask-cors
+requests
